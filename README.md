@@ -285,6 +285,6 @@ Ships fast. Looks alive. Converts.
 
 Built with intention · Deployed with confidence · Measured in conversions
 
-**[ecoyaan.vercel.app](https://ecoyaan.vercel.app)** · Made for India 🌿
+**[ecoyaan.vercel.app](https://ecoyaan-coral.vercel.app/)** · Made for India 🌿
 
 </div>
