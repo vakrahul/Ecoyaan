@@ -5,6 +5,7 @@ import { useRouter } from "next/navigation";
 import { useCart } from "@/context/CartContext";
 import { CartItem } from "@/components/checkout/CartItem";
 import { OrderSummary } from "@/components/checkout/OrderSummary";
+import { GatewayUpsellStrip } from "@/components/checkout/GatewayUpsellStrip";
 import { Button } from "@/components/ui/Button";
 import { Leaf, ShieldCheck, Truck, Tag, X } from "lucide-react";
 import Link from "next/link";
@@ -66,6 +67,9 @@ export function CartClient() {
           />
         ))}
       </div>
+
+      {/* AI upsell — powered by Agent Commerce Gateway */}
+      <GatewayUpsellStrip />
 
       {/* Coupon code section */}
       <div className="bg-white rounded-2xl border border-gray-100 p-4 animate-fade-up stagger-2">
